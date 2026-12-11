@@ -1,6 +1,6 @@
 {
   "name": "@webship.co/workspace-opencart",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OpenCart for Webship Workspace: the builder (`cmd-opencart-project.sh`) in every sites folder, a shop installed with OpenCart's own installer and its demo catalog, the default accounts (an administrator, a catalog editor, a customer), the sample data (bank transfer and a coupon), the shop's tool (`cmd-tools-opencart-cli.sh`), the OpenCart step pack wired into the testing setup, and its AI items in their folders: two agents, a skill, a command and two prompts.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",

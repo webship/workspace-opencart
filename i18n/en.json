@@ -1,0 +1,10 @@
+[
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):",
+  "\"` it runs a command in the shop's web root (`--run \"php -m\"`), and with `--add-users`, `--cancel-users`, `--sample-data` or `--tidy` it changes it.",
+  "` says what the shop holds; with `--run \"",
+  "` sets up webship-js with the OpenCart step pack; `--run` runs the suite.",
+  "`bash cmd-opencart-project.sh",
+  "`bash cmd-tools-opencart-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://"
+]

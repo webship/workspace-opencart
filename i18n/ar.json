@@ -1,0 +1,11 @@
+{
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-data` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "\"` it runs a command in the shop's web root (`--run \"php -m\"`), and with `--add-users`, `--cancel-users`, `--sample-data` or `--tidy` it changes it.": "\"` يشغّل أمرًا في جذر الويب للمتجر (`--run \"php -m\"`)، ومع `--add-users` أو `--cancel-users` أو `--sample-data` أو `--tidy` يغيّره.",
+  "` says what the shop holds; with `--run \"": "` يذكر ما يحتويه المتجر؛ ومع `--run \"",
+  "` sets up webship-js with the OpenCart step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات OpenCart؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-opencart-project.sh": "`bash cmd-opencart-project.sh",
+  "`bash cmd-tools-opencart-cli.sh": "`bash cmd-tools-opencart-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "OpenCart": "OpenCart"
+}
